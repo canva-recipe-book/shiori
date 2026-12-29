@@ -92,7 +92,7 @@ progress::-moz-progress-bar {background:var(--green)}
 .consult {background:#f7e9e5}
 .consult h2,.next h2 {margin:.6rem 0}
 .consult .button {margin-top:1rem}
-.consult .muted {margin-top:.4rem}
+.course-shell > .consult {padding:1.25rem;margin-top:1rem;font-size:.95rem;text-wrap:pretty}
 .footer {text-align:center;padding:2.5rem 0;border-top:1px solid var(--border);background:#efe4d8}
 .footer p:not(.eyebrow) {font-size:.85rem;margin:.65rem auto;max-width:650px}
 .muted {color:var(--muted);font-size:.88rem}

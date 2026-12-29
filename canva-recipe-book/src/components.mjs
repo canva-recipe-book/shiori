@@ -1,5 +1,9 @@
 import {site} from './recipes.mjs';
 
+export function consultationButton(label) {
+  return `<a class="button primary" href="${site.consultationUrl}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+}
+
 const icons = {
   book:'<path d="M12 6c-3-2-6-3-10-2v14c4-1 7 0 10 2 3-2 6-3 10-2V4c-4-1-7 0-10 2v14"/>',
   heart:'<path d="M20.8 5.8a5 5 0 0 0-7.1 0L12 7.5l-1.7-1.7a5 5 0 1 0-7.1 7.1L12 21l8.8-8.1a5 5 0 0 0 0-7.1z"/>',

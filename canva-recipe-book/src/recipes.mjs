@@ -2,7 +2,7 @@ export const site = {
   title: 'しおりのCanva副業レシピBOOK',
   english: "SHIORI'S CANVA RECIPE BOOK",
   illustration: './assets/shiori.webp',
-  consultationUrl: '', // 【しおりが入力】無料個別相談の正式なURL
+  consultationUrl: 'https://s.lmes.jp/landing-qr/2004212923-5Wro9M62?uLand=4lTUDK',
 };
 
 export const stages = [

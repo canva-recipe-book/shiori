@@ -1,4 +1,4 @@
-import {heading,illustration} from './components.mjs';
+import {consultationButton,heading,illustration} from './components.mjs';
 import {recipes} from './recipes.mjs';
 import {recipe01Checks} from './state.mjs';
 import {researchChecks,hasText} from './research.mjs';
@@ -73,6 +73,10 @@ export function coursePage(index){
       ${hasCombinedChecks?`<section class="section" id="course-finish">${heading('CHECKLIST','レシピの最終チェック')}
       <p id="course-status" class="selection-count" role="status"></p><ul id="course-incomplete"></ul><div id="course-checks"></div></section>`:''}
       ${nextBlock(index)}
+      <aside class="consult" aria-label="無料個別相談">
+        <p>「一人ではなかなか進められない」「自分に合った進め方を相談したい」という方は、無料個別相談も活用してくださいね。</p>
+        ${consultationButton('無料個別相談を申し込む')}
+      </aside>
     </div>
   </main>`;
 }

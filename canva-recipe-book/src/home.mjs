@@ -1,5 +1,5 @@
 import {site, stages, recipes} from './recipes.mjs';
-import {icon, heading, illustration} from './components.mjs';
+import {icon, consultationButton,heading, illustration} from './components.mjs';
 import {courseProgress} from './course-state.mjs';
 
 const firstRecipe = recipes[0];
@@ -70,8 +70,9 @@ export function home(state,research,schedule,action,practice,referenceImages,por
       </section>`).join('')}</div>
     </section>
     <section class="wrap section"><div class="consult">
-      ${icon('message',34)}<h2>一人で進めるのが不安な方へ</h2><p>自分に合う働き方や、何から始めたらいいかを相談したい方へ。<br>無料個別相談のご案内です。</p>
-      ${site.consultationUrl ? `<a class="button primary" href="${site.consultationUrl}">無料個別相談について見る</a>` : '<button type="button" class="button" disabled>無料個別相談について見る</button><p class="muted">相談のご案内は準備中です。</p>'}
+      ${icon('message',34)}<h2>一人で悩まず、まずは相談してみませんか？</h2>
+      <p>「自分にはどんな仕事が合っているんだろう？」「何から始めればいいの？」そんなお悩みを、今の生活や目標に合わせて一緒に整理しましょう。</p>
+      ${consultationButton('無料個別相談はこちら')}
     </div></section>
   </main>`;
 }
